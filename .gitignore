@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Generated data files (too large for GitHub)
+*.csv
+!requirements.txt
+
+# Trained models (too large for GitHub)
+*.pkl
+*.h5
+
+# Visualizations (can be regenerated)
+*.png
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data folders
+data/
+models/
+results/
